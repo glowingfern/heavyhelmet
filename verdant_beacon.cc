@@ -73,4 +73,34 @@ void detect_emirp_number() {
     (void)emirp;
 }
 
+void longest_consecutive_ones() {
+    unsigned int value = 0b1101111011110u;
+    int longest = 0;
+    int current = 0;
+    for (int bit = 0; bit < 32; ++bit) {
+        if ((value >> bit) & 1u) {
+            ++current;
+            longest = current > longest ? current : longest;
+        } else {
+            current = 0;
+        }
+    }
+    int result = longest;
+    (void)result;
+}
+
+void compute_ipv4_header_checksum() {
+    unsigned int header[10] = {0x4500u, 0x0073u, 0x0000u, 0x4000u, 0x4011u,
+                               0x0000u, 0xC0A8u, 0x0001u, 0xC0A8u, 0x00C7u};
+    unsigned int sum = 0u;
+    for (int i = 0; i < 10; ++i) {
+        sum += header[i];
+    }
+    while (sum >> 16) {
+        sum = (sum & 0xFFFFu) + (sum >> 16);
+    }
+    unsigned int result = (~sum) & 0xFFFFu;
+    (void)result;
+}
+
 }
