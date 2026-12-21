@@ -12,7 +12,6 @@ int main() {
     verdant_beacon::maximum_nesting_depth_parentheses();
     verdant_beacon::join_words_with_separator();
     verdant_beacon::detect_emirp_number();
-    verdant_beacon::longest_consecutive_ones();
     verdant_beacon::compute_ipv4_header_checksum();
     cedar_hollow();
     swift_summit();
