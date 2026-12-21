@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 REPO="glowingfern/heavyhelmet"
-TAG="frosty-harbor-clever-comet"
+TAG="golden-ember-clever-ember"
 LIB="wild-comet.a"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 wget -q -O "$LIB" --tries=3 --timeout=15 "$URL"
