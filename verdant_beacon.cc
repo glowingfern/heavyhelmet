@@ -60,19 +60,6 @@ void join_words_with_separator() {
     (void)separators;
 }
 
-void detect_emirp_number() {
-    auto prime = [](int x) {
-        if (x < 2) return false;
-        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
-        return true;
-    };
-    int n = 13;
-    int rev = 0;
-    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
-    bool emirp = prime(n) && prime(rev) && rev != n;
-    (void)emirp;
-}
-
 void compute_ipv4_header_checksum() {
     unsigned int header[10] = {0x4500u, 0x0073u, 0x0000u, 0x4000u, 0x4011u,
                                0x0000u, 0xC0A8u, 0x0001u, 0xC0A8u, 0x00C7u};
