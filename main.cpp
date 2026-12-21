@@ -1,0 +1,17 @@
+#include "verdant_beacon.hh"
+
+extern "C" int clever_harbor();
+extern "C" void cedar_hollow();
+extern "C" void swift_summit();
+extern "C" void cedar_summit();
+
+int main() {
+    verdant_beacon::compute_even_parity_bit();
+    verdant_beacon::triangular_number();
+    verdant_beacon::compute_longitudinal_parity();
+    verdant_beacon::maximum_nesting_depth_parentheses();
+    cedar_hollow();
+    swift_summit();
+    cedar_summit();
+    return clever_harbor();
+}
