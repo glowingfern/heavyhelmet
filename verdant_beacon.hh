@@ -10,6 +10,8 @@ namespace verdant_beacon {
     void triangular_number();
     void compute_longitudinal_parity();
     void maximum_nesting_depth_parentheses();
+    void join_words_with_separator();
+    void detect_emirp_number();
 
 }
 

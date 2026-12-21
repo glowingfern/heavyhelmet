@@ -44,4 +44,33 @@ void maximum_nesting_depth_parentheses() {
     (void)max_depth;
 }
 
+void join_words_with_separator() {
+    std::vector<std::string> words = {"red", "green", "blue", "yellow"};
+    std::string joined;
+    for (std::size_t i = 0; i < words.size(); ++i) {
+        if (i > 0) joined += " | ";
+        joined += words[i];
+    }
+    std::size_t separators = 0;
+    std::size_t pos = joined.find(" | ");
+    while (pos != std::string::npos) {
+        ++separators;
+        pos = joined.find(" | ", pos + 3);
+    }
+    (void)separators;
+}
+
+void detect_emirp_number() {
+    auto prime = [](int x) {
+        if (x < 2) return false;
+        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
+        return true;
+    };
+    int n = 13;
+    int rev = 0;
+    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
+    bool emirp = prime(n) && prime(rev) && rev != n;
+    (void)emirp;
+}
+
 }

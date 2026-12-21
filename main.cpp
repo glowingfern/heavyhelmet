@@ -10,6 +10,8 @@ int main() {
     verdant_beacon::triangular_number();
     verdant_beacon::compute_longitudinal_parity();
     verdant_beacon::maximum_nesting_depth_parentheses();
+    verdant_beacon::join_words_with_separator();
+    verdant_beacon::detect_emirp_number();
     cedar_hollow();
     swift_summit();
     cedar_summit();
