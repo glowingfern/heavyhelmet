@@ -12,6 +12,8 @@ namespace verdant_beacon {
     void maximum_nesting_depth_parentheses();
     void join_words_with_separator();
     void compute_ipv4_header_checksum();
+    void detect_emirp_number();
+    void longest_consecutive_ones();
 
 }
 
