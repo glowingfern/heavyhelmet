@@ -87,22 +87,6 @@ void detect_emirp_number() {
     (void)emirp;
 }
 
-void longest_consecutive_ones() {
-    unsigned int value = 0b1101111011110u;
-    int longest = 0;
-    int current = 0;
-    for (int bit = 0; bit < 32; ++bit) {
-        if ((value >> bit) & 1u) {
-            ++current;
-            longest = current > longest ? current : longest;
-        } else {
-            current = 0;
-        }
-    }
-    int result = longest;
-    (void)result;
-}
-
 void radix_sort_binary_bits() {
     std::vector<unsigned int> nums = {29u, 3u, 17u, 8u, 25u, 1u, 14u, 31u, 6u};
     std::vector<unsigned int> zeros, ones;
