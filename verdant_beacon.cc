@@ -103,4 +103,43 @@ void longest_consecutive_ones() {
     (void)result;
 }
 
+void radix_sort_binary_bits() {
+    std::vector<unsigned int> nums = {29u, 3u, 17u, 8u, 25u, 1u, 14u, 31u, 6u};
+    std::vector<unsigned int> zeros, ones;
+    for (unsigned int bit = 0; bit < 5; ++bit) {
+        zeros.clear();
+        ones.clear();
+        for (unsigned int x : nums) {
+            if ((x >> bit) & 1u) ones.push_back(x);
+            else zeros.push_back(x);
+        }
+        nums = zeros;
+        nums.insert(nums.end(), ones.begin(), ones.end());
+    }
+    unsigned int checksum = 0;
+    for (std::size_t i = 0; i < nums.size(); ++i) checksum += nums[i] * static_cast<unsigned int>(i + 1);
+    (void)checksum;
+}
+
+void count_convex_hull_vertices() {
+    long long px[8] = {0, 1, 2, 0, 2, 1, 1, 3};
+    long long py[8] = {0, 0, 0, 2, 2, 2, 1, 1};
+    int hull_vertices = 0;
+    for (int i = 0; i < 8; ++i) {
+        bool inside_triangle = false;
+        for (int a = 0; a < 8; ++a) for (int b = a + 1; b < 8; ++b) for (int c = b + 1; c < 8; ++c) {
+            if (a == i || b == i || c == i) continue;
+            long long d1 = (px[b] - px[a]) * (py[i] - py[a]) - (py[b] - py[a]) * (px[i] - px[a]);
+            long long d2 = (px[c] - px[b]) * (py[i] - py[b]) - (py[c] - py[b]) * (px[i] - px[b]);
+            long long d3 = (px[a] - px[c]) * (py[i] - py[c]) - (py[a] - py[c]) * (px[i] - px[c]);
+            bool strict = (d1 > 0 && d2 > 0 && d3 > 0) || (d1 < 0 && d2 < 0 && d3 < 0);
+            bool on_edge = (d1 == 0 || d2 == 0 || d3 == 0) && !((d1 > 0 || d2 > 0 || d3 > 0) && (d1 < 0 || d2 < 0 || d3 < 0));
+            inside_triangle = inside_triangle || strict || on_edge;
+        }
+        hull_vertices += inside_triangle ? 0 : 1;
+    }
+    int result = hull_vertices;
+    (void)result;
+}
+
 }

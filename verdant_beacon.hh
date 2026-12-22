@@ -14,6 +14,8 @@ namespace verdant_beacon {
     void compute_ipv4_header_checksum();
     void detect_emirp_number();
     void longest_consecutive_ones();
+    void radix_sort_binary_bits();
+    void count_convex_hull_vertices();
 
 }
 
