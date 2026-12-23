@@ -147,4 +147,37 @@ void approximate_polygon_perimeter() {
     (void)result;
 }
 
+void longest_consecutive_ones() {
+    unsigned int value = 0b1101111011110u;
+    int longest = 0;
+    int current = 0;
+    for (int bit = 0; bit < 32; ++bit) {
+        if ((value >> bit) & 1u) {
+            ++current;
+            longest = current > longest ? current : longest;
+        } else {
+            current = 0;
+        }
+    }
+    int result = longest;
+    (void)result;
+}
+
+void clamp_value_branchless() {
+    int samples[4] = {-40, 12, 150, 77};
+    int low = 0;
+    int high = 100;
+    int sum = 0;
+    for (int i = 0; i < 4; ++i) {
+        int v = samples[i];
+        int d_low = v - low;
+        v = low + (d_low & ~(d_low >> 31));
+        int d_high = high - v;
+        v = high - (d_high & ~(d_high >> 31));
+        sum += v;
+    }
+    int result = sum;
+    (void)result;
+}
+
 }
