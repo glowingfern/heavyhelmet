@@ -15,6 +15,8 @@ int main() {
     verdant_beacon::detect_emirp_number();
     verdant_beacon::radix_sort_binary_bits();
     verdant_beacon::count_convex_hull_vertices();
+    verdant_beacon::longest_consecutive_ones();
+    verdant_beacon::approximate_polygon_perimeter();
     cedar_hollow();
     swift_summit();
     cedar_summit();
