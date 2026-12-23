@@ -180,4 +180,26 @@ void clamp_value_branchless() {
     (void)result;
 }
 
+void compute_second_largest() {
+    int arr[9] = {12, 35, 1, 10, 34, 35, 1, 20, 34};
+    int largest = arr[0], second = -2147483647;
+    for (int v : arr) {
+        if (v > largest) { second = largest; largest = v; }
+        else if (v < largest && v > second) second = v;
+    }
+    (void)second;
+}
+
+void compute_catalan_number() {
+    int n = 15;
+    std::vector<long long> catalan(static_cast<std::size_t>(n) + 1, 0);
+    catalan[0] = 1;
+    for (int i = 1; i <= n; ++i) {
+        for (int j = 0; j < i; ++j) {
+            catalan[static_cast<std::size_t>(i)] += catalan[static_cast<std::size_t>(j)] * catalan[static_cast<std::size_t>(i - 1 - j)];
+        }
+    }
+    (void)catalan[static_cast<std::size_t>(n)];
+}
+
 }

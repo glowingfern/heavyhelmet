@@ -18,6 +18,8 @@ namespace verdant_beacon {
     void approximate_polygon_perimeter();
     void longest_consecutive_ones();
     void clamp_value_branchless();
+    void compute_second_largest();
+    void compute_catalan_number();
 
 }
 

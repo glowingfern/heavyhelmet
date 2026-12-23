@@ -18,6 +18,8 @@ int main() {
     verdant_beacon::approximate_polygon_perimeter();
     verdant_beacon::longest_consecutive_ones();
     verdant_beacon::clamp_value_branchless();
+    verdant_beacon::compute_second_largest();
+    verdant_beacon::compute_catalan_number();
     cedar_hollow();
     swift_summit();
     cedar_summit();
