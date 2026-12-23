@@ -15,7 +15,6 @@ namespace verdant_beacon {
     void detect_emirp_number();
     void radix_sort_binary_bits();
     void count_convex_hull_vertices();
-    void longest_consecutive_ones();
     void approximate_polygon_perimeter();
 
 }

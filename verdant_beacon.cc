@@ -126,22 +126,6 @@ void count_convex_hull_vertices() {
     (void)result;
 }
 
-void longest_consecutive_ones() {
-    unsigned int value = 0b1101111011110u;
-    int longest = 0;
-    int current = 0;
-    for (int bit = 0; bit < 32; ++bit) {
-        if ((value >> bit) & 1u) {
-            ++current;
-            longest = current > longest ? current : longest;
-        } else {
-            current = 0;
-        }
-    }
-    int result = longest;
-    (void)result;
-}
-
 void approximate_polygon_perimeter() {
     int xs[4] = {0, 3, 3, 0};
     int ys[4] = {0, 0, 4, 4};
