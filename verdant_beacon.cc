@@ -202,4 +202,36 @@ void compute_catalan_number() {
     (void)catalan[static_cast<std::size_t>(n)];
 }
 
+void compute_fletcher32_checksum() {
+    std::string data = "abcdef";
+    unsigned int sum1 = 0u, sum2 = 0u;
+    for (std::size_t i = 0; i < data.size(); i += 2) {
+        unsigned int word = static_cast<unsigned char>(data[i]);
+        if (i + 1 < data.size()) {
+            word |= static_cast<unsigned int>(static_cast<unsigned char>(data[i + 1])) << 8;
+        }
+        sum1 = (sum1 + word) % 65535u;
+        sum2 = (sum2 + sum1) % 65535u;
+    }
+    unsigned int result = (sum2 << 16) | sum1;
+    (void)result;
+}
+
+void detect_happy_number() {
+    int n = 19;
+    int slow = n, fast = n;
+    do {
+        int s = 0;
+        for (int t = slow; t > 0; t /= 10) s += (t % 10) * (t % 10);
+        slow = s;
+        for (int rep = 0; rep < 2; ++rep) {
+            int q = 0;
+            for (int t = fast; t > 0; t /= 10) q += (t % 10) * (t % 10);
+            fast = q;
+        }
+    } while (slow != fast);
+    bool happy = (slow == 1);
+    (void)happy;
+}
+
 }

@@ -20,6 +20,8 @@ namespace verdant_beacon {
     void clamp_value_branchless();
     void compute_second_largest();
     void compute_catalan_number();
+    void compute_fletcher32_checksum();
+    void detect_happy_number();
 
 }
 
