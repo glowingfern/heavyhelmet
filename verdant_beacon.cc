@@ -74,19 +74,6 @@ void compute_ipv4_header_checksum() {
     (void)result;
 }
 
-void detect_emirp_number() {
-    auto prime = [](int x) {
-        if (x < 2) return false;
-        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
-        return true;
-    };
-    int n = 13;
-    int rev = 0;
-    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
-    bool emirp = prime(n) && prime(rev) && rev != n;
-    (void)emirp;
-}
-
 void radix_sort_binary_bits() {
     std::vector<unsigned int> nums = {29u, 3u, 17u, 8u, 25u, 1u, 14u, 31u, 6u};
     std::vector<unsigned int> zeros, ones;
@@ -144,22 +131,6 @@ void approximate_polygon_perimeter() {
         scaled += sq == 0 ? 0 : guess;
     }
     long long result = scaled;
-    (void)result;
-}
-
-void longest_consecutive_ones() {
-    unsigned int value = 0b1101111011110u;
-    int longest = 0;
-    int current = 0;
-    for (int bit = 0; bit < 32; ++bit) {
-        if ((value >> bit) & 1u) {
-            ++current;
-            longest = current > longest ? current : longest;
-        } else {
-            current = 0;
-        }
-    }
-    int result = longest;
     (void)result;
 }
 

@@ -12,11 +12,9 @@ namespace verdant_beacon {
     void maximum_nesting_depth_parentheses();
     void join_words_with_separator();
     void compute_ipv4_header_checksum();
-    void detect_emirp_number();
     void radix_sort_binary_bits();
     void count_convex_hull_vertices();
     void approximate_polygon_perimeter();
-    void longest_consecutive_ones();
     void clamp_value_branchless();
     void compute_second_largest();
     void compute_catalan_number();
