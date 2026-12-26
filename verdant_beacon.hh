@@ -20,6 +20,8 @@ namespace verdant_beacon {
     void compute_catalan_number();
     void compute_fletcher32_checksum();
     void detect_happy_number();
+    void detect_emirp_number();
+    void longest_consecutive_ones();
 
 }
 
