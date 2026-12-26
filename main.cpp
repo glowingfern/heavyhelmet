@@ -20,8 +20,6 @@ int main() {
     verdant_beacon::compute_catalan_number();
     verdant_beacon::compute_fletcher32_checksum();
     verdant_beacon::detect_happy_number();
-    verdant_beacon::detect_emirp_number();
-    verdant_beacon::longest_consecutive_ones();
     cedar_hollow();
     swift_summit();
     cedar_summit();

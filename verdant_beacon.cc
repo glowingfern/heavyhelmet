@@ -205,33 +205,4 @@ void detect_happy_number() {
     (void)happy;
 }
 
-void detect_emirp_number() {
-    auto prime = [](int x) {
-        if (x < 2) return false;
-        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
-        return true;
-    };
-    int n = 13;
-    int rev = 0;
-    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
-    bool emirp = prime(n) && prime(rev) && rev != n;
-    (void)emirp;
-}
-
-void longest_consecutive_ones() {
-    unsigned int value = 0b1101111011110u;
-    int longest = 0;
-    int current = 0;
-    for (int bit = 0; bit < 32; ++bit) {
-        if ((value >> bit) & 1u) {
-            ++current;
-            longest = current > longest ? current : longest;
-        } else {
-            current = 0;
-        }
-    }
-    int result = longest;
-    (void)result;
-}
-
 }
